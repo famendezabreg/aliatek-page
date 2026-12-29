@@ -209,3 +209,77 @@
     margin: 24px auto 0;
   }
 }
+
+/* Palabra clave dentro del h1 del inicio: se ve como la etiqueta anterior */
+.hero h1 {
+  margin-top: 0;
+}
+.hero h1 .tag {
+  display: flex;
+  width: fit-content;
+  margin-bottom: 22px;
+  font-family: var(--body);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.14em;
+}
+.svc-hero h1 {
+  font-size: clamp(34px, 4.6vw, 56px);
+  line-height: 1.08;
+}
+
+/* Preguntas frecuentes */
+#preguntas h2 {
+  margin-bottom: 32px;
+}
+#preguntas h2 em {
+  font-style: normal;
+  color: var(--orange);
+}
+.faq {
+  display: grid;
+  gap: 12px;
+  max-width: 860px;
+}
+.faq details {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--paper);
+  padding: 0 24px;
+}
+.faq summary {
+  position: relative;
+  padding: 20px 36px 20px 0;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 17px;
+}
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+.faq summary::after {
+  content: "+";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 26px;
+  color: var(--orange);
+}
+.faq details[open] summary::after {
+  content: "–";
+}
+.faq p {
+  margin: 0;
+  padding-bottom: 22px;
+  color: var(--mute);
+}
+.svc-sec.faq-sec {
+  padding-top: 0;
+}
+.svc-sec.alt + .faq-sec {
+  padding-top: 72px;
+}
